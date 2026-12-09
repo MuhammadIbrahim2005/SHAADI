@@ -34,7 +34,7 @@ export default function App() {
       {opened && petals.map((style, i) => <i key={i} className="petal" style={style} />)}
       <main className="page">
         <section className="hero"><Flora /><div className="card rv">
-          <p className="serif host rv">Mr. &amp; Mrs. Dr. Sher Afgun Khan</p><p className="it rv">cordially invite you to the<br /> Weeding ceremony of their beloved daughter</p>
+          <p className="serif host rv">Mr. &amp; Mrs. Dr. Sher Afgun Khan</p><p className="it rv">cordially invite you to the<br /> Wedding ceremony of their beloved daughter</p>
           <h1 className="rv"><span>Zainab Muhammad</span><span className="it">with</span><span> Abdul Qadeer Khan</span></h1></div><Flora flip /></section>
         <section>
           <Countdown title="Nikkah" end="2026-12-24T12:00:00+05:00" />
